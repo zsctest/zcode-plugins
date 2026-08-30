@@ -1,0 +1,21 @@
+{
+  "name": "local-agent-workflows",
+  "description": "Local ZCode agent workflow plugins",
+  "plugins": [
+    {
+      "name": "zcode-codex-workflow",
+      "source": "./plugins/zcode-codex-workflow",
+      "description": "Use Codex CLI as planner or adopt existing ExecPlans; ZCode implements; reviews use fresh sessions with compact context.",
+      "version": "0.3.1",
+      "category": "development",
+      "tags": [
+        "codex",
+        "zcode",
+        "plan",
+        "review",
+        "workflow"
+      ],
+      "strict": true
+    }
+  ]
+}

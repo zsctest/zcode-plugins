@@ -1,0 +1,17 @@
+{
+  "name": "zcode-codex-workflow",
+  "version": "0.3.1",
+  "description": "Codex CLI plans or adopts an existing ExecPlan; ZCode implements; each review uses a fresh Codex session with compact review context.",
+  "author": "Local",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "zcode",
+    "execplan",
+    "review",
+    "workflow"
+  ],
+  "commands": "commands",
+  "skills": "skills",
+  "hooks": "hooks/hooks.json"
+}
